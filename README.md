@@ -2,8 +2,8 @@
 
 JobGuard AI evaluates pasted job adverts, recruitment emails, and WhatsApp/SMS messages to flag potential recruitment scams and explain why. It combines a calibrated text classifier with domain-specific red-flag rules tailored to modern and Nigerian recruitment tactics.
 
-> **Live Demo:** `https://jobguard-ai-95kh.onrender.com/`  
-> **Portfolio:** `https://abdulmalik-ade.github.io`
+> **Live Demo:** https://jobguard-ai-95kh.onrender.com/  
+> **Portfolio:** https://abdulmalik-ade.github.io
 
 ---
 
